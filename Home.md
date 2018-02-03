@@ -46,4 +46,14 @@ System Memory : 8 GB 1867 MHz DDR3
 We are using Python 3.6 and the PyCharm editor 2017.3.3
 
 1.4 – Input/Output:
+![](https://github.com/srinivas40687/Python_Lab_Assignments/blob/master/Lab1/Documentation/Password_Validation.png)
+![](https://github.com/srinivas40687/Python_Lab_Assignments/blob/master/Lab1/Documentation/PaswordValid_Output.png)
+![](https://github.com/srinivas40687/Python_Lab_Assignments/blob/master/Lab1/Documentation/Words.png)
+![](https://github.com/srinivas40687/Python_Lab_Assignments/blob/master/Lab1/Documentation/Words_Output.png)
+![](https://github.com/srinivas40687/Python_Lab_Assignments/blob/master/Lab1/Documentation/Triplets.png)
+![](https://github.com/srinivas40687/Python_Lab_Assignments/blob/master/Lab1/Documentation/Triplets_Output.png)
+![](https://github.com/srinivas40687/Python_Lab_Assignments/blob/master/Lab1/Documentation/StudentsList.png)
+![](https://github.com/srinivas40687/Python_Lab_Assignments/blob/master/Lab1/Documentation/Words_Output.png)
+
+
 
