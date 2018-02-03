@@ -78,7 +78,7 @@ equal to 1 when we divide the length of the sentence by 2 and then it shows the 
 
 Find Longest Word
          We use a FOR loop, initially we define the longest word as null then we take each word in the sentence and compares it with the longest word using a IF loop.
-![](https://github.com/srinivas40687/Python_Lab_Assignments/blob/master/Lab1/Documentation/Words_Snippet3.png) 
+![](https://github.com/srinivas40687/Python_Lab_Assignments/blob/master/Lab1/Documentation/Words_snippet2.png) 
 
 If the length of the word is greater than the longest word then the longest word is updates with the present word. This continues until all the words in the sentence are finished comparing.
 If the length of the word is not greater than the longest word then the longest word is not updated and remains with the same old word.
@@ -87,7 +87,7 @@ If the length of the word is not greater than the longest word then the longest 
 
 Reverse the words
          We take each word in the sentence at a time 
-![](https://github.com/srinivas40687/Python_Lab_Assignments/blob/master/Lab1/Documentation/Words_snippet2.png)
+![](https://github.com/srinivas40687/Python_Lab_Assignments/blob/master/Lab1/Documentation/Words_Snippet3.png)
 
 and reverse the word using the pre-defined function “word[::-1]” and joins all the words that are reversed one by one using “.join” command and makes it a new sentence.
 RESULT
