@@ -1,12 +1,10 @@
 ## Objective 
-* Q1-Dictionaries concept - Objects are stored as key-value pairs and the result is obtained based on comparing the value.
-* Q2-Stores the values in the list and uses the concepts of loops
-* Q3-Utilizes the concepts of oops and inheritance 
-* Q4-Uses Numpy library to produce a random vector and bincount and argmax methods to find the most frequent integer
+1. Uses the concepts of classes and inheritance
+2. Works with numpy library
+3. Works on dictionary concept
 ## Features
-* The code snippets are optimized with O(n) time complexity and doesn't affect the performance of the system even their is an increase in the size of user input. 
-* Python libraries are imported like numpy and loop statements are used in code for efficient results.
-* Usage of OOPS concepts like classes and inheritance
+1. O(n) Complexity
+2. OOPS concept
 ## Configuration
 * Python 3.6.4
 * Python IDE – Pycharm
@@ -15,27 +13,24 @@
 * All the elements are stored as key-value pairs in the books variable 
 * The range will be taken and that will be compared with the value pair and the matched key items will be appended as string
 
-![](https://github.com/Pujitac95/Python/blob/master/lab2/documentation/1.PNG)
+![](https://github.com/srinivas40687/Python_Lab_Assignments/blob/master/Lab_2/Documentation/1.PNG)
 ## With any given number n, In any mobile, there is contact list. Create a list of contacts
 * Display contact by name 
 
-![](https://github.com/Pujitac95/Python/blob/master/lab2/documentation/2a.PNG)
+![](https://github.com/srinivas40687/Python_Lab_Assignments/blob/master/Lab_2/Documentation/2a.PNG)
 
-* Display contact by number 
+* Display contact by number * Edit contact by name
 
-![](https://github.com/Pujitac95/Python/blob/master/lab2/documentation/2b.PNG)
+![](https://github.com/srinivas40687/Python_Lab_Assignments/blob/master/Lab_2/Documentation2b.PNG)
 
-* Edit contact by name 
-
-![](https://github.com/Pujitac95/Python/blob/master/lab2/documentation/2c.PNG)
 
 ## Write a python program to create any one of the following management systems.
 ### Library Management System
-![](https://github.com/Pujitac95/Python/blob/master/lab2/documentation/3a.PNG)
-![](https://github.com/Pujitac95/Python/blob/master/lab2/documentation/3b.PNG)
+![](https://github.com/srinivas40687/Python_Lab_Assignments/blob/master/Lab_2/Documentation/3a.PNG)
+![](https://github.com/srinivas40687/Python_Lab_Assignments/blob/master/Lab_2/Documentation/3b.PNG)
 
 ## Using Numpy create a random vector of size 15 having only Integers in the range 0 -20. Write a program to find the most frequent item/value in the vector list.
-![](/4.PNG)
+![](https://github.com/srinivas40687/Python_Lab_Assignments/blob/master/Lab_2/Documentation/4.PNG)
 
 ## Code Snippets 
 ### Source Code-1
