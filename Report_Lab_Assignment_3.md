@@ -1,3 +1,8 @@
+
+Welcome to the Python_Lab_Assignment_3 Wiki
+
+Srinivas Potluri 16230589 Class ID : 42
+
 Objective:
 Perform various operations using machine learning mechanisms.
 "	Problem 1: To perform linear discriminant analysis on the dataset of our choice
